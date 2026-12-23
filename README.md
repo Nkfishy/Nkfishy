@@ -10,12 +10,12 @@ Developing practical skills in security operations, governance, risk, compliance
 
 <img src="assets/loadout/linux.svg" height="28" alt="Linux" />
 <img src="assets/loadout/windows.svg" height="28" alt="Windows" />  
-
+<br /> 
 <img src="assets/loadout/c.svg" height="28" alt="C" />
 <img src="assets/loadout/python.svg" height="28" alt="Python" />
 <img src="assets/loadout/bash.svg" height="28" alt="Bash" />
 <img src="assets/loadout/arm-assembly.svg" height="28" alt="ARM Assembly" />  
-
+<br /> 
 <img src="assets/loadout/wireshark.svg" height="28" alt="Wireshark" />
 <img src="assets/loadout/burp-suite.svg" height="28" alt="Burp Suite" />
 <img src="assets/loadout/gobuster.svg" height="28" alt="Gobuster" />
@@ -69,13 +69,7 @@ I’m building a broad cybersecurity foundation with a focus on both operational
 </table>
 
 ## SOC
-
-<img src="assets/loadout/splunk.svg" height="28" alt="Splunk" />
-<img src="assets/loadout/siem.svg" height="28" alt="SIEM" />
-<img src="assets/loadout/elastic.svg" height="28" alt="Elastic" />
-<img src="assets/loadout/mitre-attck.svg" height="28" alt="MITRE ATT&CK" />
-<img src="assets/loadout/sigma.svg" height="28" alt="Sigma" />
-
+<img src="assets/loadout/splunk.svg" height="28" alt="Splunk" /> <img src="assets/loadout/siem.svg" height="28" alt="SIEM" /> <img src="assets/loadout/elastic.svg" height="28" alt="Elastic" /> <img src="assets/loadout/mitre-attck.svg" height="28" alt="MITRE ATT&CK" /> <img src="assets/loadout/sigma.svg" height="28" alt="Sigma" />
 ### SOC Projects
 
 <table width="100%">
@@ -107,27 +101,59 @@ I’m building a broad cybersecurity foundation with a focus on both operational
 
 ### Certification in Progress
 
-| Certification | Status |
-| :--- | :--- |
-| TryHackMe Security Analyst Level 1 (SAL1) | In progress |
+<table width="100%">
+  <colgroup>
+    <col width="75%" />
+    <col width="25%" />
+  </colgroup>
+  <thead>
+    <tr>
+      <th>Certification</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>TryHackMe Security Analyst Level 1 (SAL1)</td>
+      <td>In progress</td>
+    </tr>
+  </tbody>
+</table>
 
 ## Vulnerability Assessment
 
-For authorized, in-scope servers, I document validated findings and translate them into prioritized remediation work.
-
 <table width="100%">
-  <thead>
-    <tr>
-      <th width="22%">Server</th>
-      <th width="28%">Vulnerability Assessment</th>
-      <th width="18%">Category</th>
+  <colgroup>
+    <col width="20%" />
+    <col width="60%" />
+    <col width="20%" />
+  </colgroup
+  </thead>
+    </tr>
+      <th>Server</th>
+      <th>Vulnerability Assessment</th>
+      <th>Category</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>FTP Server</td>
-      <td><a href="https://example.com/repo">Vulnerability Assessment</a></td>
+      <td><a href="https://github.com/Nkfishy/vulnerability-assessment-writeup/blob/main/advisory-ftp-server.md">Vulnerability Assessment</a></td>
       <td>FTP</td>
+    </tr>
+  </tbody>
+   <tbody>
+    <tr>
+      <td>Custem DNS Server</td>
+      <td><a href="https://github.com/Nkfishy/vulnerability-assessment-writeup/blob/main/advisory-sDNS-server.md">Vulnerability Assessment</a></td>
+      <td>DNS</td>
+    </tr>
+  </tbody>
+   <tbody>
+    <tr>
+      <td>Web Server</td>
+      <td><a href="https://github.com/Nkfishy/vulnerability-assessment-writeup/blob/main/advisory-web-application.md">Vulnerability Assessment</a></td>
+      <td>Web</td>
     </tr>
   </tbody>
 </table>
