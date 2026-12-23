@@ -1,80 +1,169 @@
 <div align="center">
- 
-<img src="divider.svg" width="100%" alt="" />
- 
-<!-- Put your avatar at assets/avatar.png (pixel art works best at 128x128 or 256x256) -->
-<img src="assets/avatar.png" width="140" alt="avatar" />
- 
-# YOUR NAME
- 
-### `CTF player · SOC analyst in training`
- 
-> *hunter-in-training: breaking boxes by day, writing detections by night.*
- 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Nkfishy)
-[![HackTheBox](https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://profile.hackthebox.com/profile/019e4226-a648-719d-bc7e-006f1850aa72?utm_medium=copy_url)
-<!--[![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)](#-soc-analyst-projects)
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)-->
- 
+
+<img src="assets/profile-banner.svg" width="100%" alt="Nkfishy, cybersecurity profile banner in charcoal and electric blue" />
+
+# Cybersecurity · SOC · GRC · CTF
+
+Developing practical skills in security operations, governance, risk, compliance, and security testing.
+
+<br /> 
+
+<img src="assets/loadout/linux.svg" height="28" alt="Linux" />
+<img src="assets/loadout/windows.svg" height="28" alt="Windows" />  
+
+<img src="assets/loadout/c.svg" height="28" alt="C" />
+<img src="assets/loadout/python.svg" height="28" alt="Python" />
+<img src="assets/loadout/bash.svg" height="28" alt="Bash" />
+<img src="assets/loadout/arm-assembly.svg" height="28" alt="ARM Assembly" />  
+
+<img src="assets/loadout/wireshark.svg" height="28" alt="Wireshark" />
+<img src="assets/loadout/burp-suite.svg" height="28" alt="Burp Suite" />
+<img src="assets/loadout/gobuster.svg" height="28" alt="Gobuster" />
+<img src="assets/loadout/autopsy.svg" height="28" alt="Autopsy" />
+
+<br />
+
+[![TryHackMe](https://img.shields.io/badge/TRYHACKME-17243A?style=for-the-badge&logo=tryhackme&logoColor=7DD3FC)](https://tryhackme.com/p/Nkfishy)
+[![Hack The Box](https://img.shields.io/badge/HACK_THE_BOX-17243A?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://profile.hackthebox.com/profile/019e4226-a648-719d-bc7e-006f1850aa72?utm_medium=copy_url) 
+
 </div>
- 
+
 ---
- 
-## 🎮 Character Stats
- 
-| Skill | Level |
+
+## Profile
+
+I’m building a broad cybersecurity foundation with a focus on both operational defense and governance. My interests span monitoring and incident response, risk and control practices, and hands-on security challenges. I aim to pair technical investigation with clear documentation and communication.
+
+## Focus Areas
+
+<table width="100%">
+  <colgroup>
+    <col width="8%" />
+    <col width="30%" />
+    <col width="62%" />
+  </colgroup>
+  <thead>
+    <tr>
+      <th></th>
+      <th align="left">Focus area</th>
+      <th align="left">Topics</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle"><img src="assets/focus/soc.svg" width="28" alt="" /></td>
+      <td valign="middle"><strong>SOC &amp; Incident Response</strong></td>
+      <td valign="middle">Log monitoring · alert triage · incident investigation · detection engineering</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><img src="assets/focus/grc.svg" width="28" alt="" /></td>
+      <td valign="middle"><strong>Governance, Risk &amp; Compliance</strong></td>
+      <td valign="middle">Risk assessment · security controls · compliance fundamentals · audit evidence</td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><img src="assets/focus/ctf.svg" width="28" alt="" /></td>
+      <td valign="middle"><strong>CTF &amp; Security Testing</strong></td>
+      <td valign="middle">Web security · cryptography · reverse engineering · binary exploitation · forensics · OSINT</td>
+    </tr>
+  </tbody>
+</table>
+
+## SOC
+
+<img src="assets/loadout/splunk.svg" height="28" alt="Splunk" />
+<img src="assets/loadout/siem.svg" height="28" alt="SIEM" />
+<img src="assets/loadout/elastic.svg" height="28" alt="Elastic" />
+<img src="assets/loadout/mitre-attck.svg" height="28" alt="MITRE ATT&CK" />
+<img src="assets/loadout/sigma.svg" height="28" alt="Sigma" />
+
+### SOC Projects
+
+<table width="100%">
+  <colgroup>
+    <col width="16%" />
+    <col width="68%" />
+    <col width="16%" />
+  </colgroup>
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Summary</th>
+      <th>Repository</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Project name</td>
+      <td>Briefly describe the SOC lab, investigation, or detection project in a sentence or two. This wider column wraps normal prose for readability.</td>
+      <td><a href="https://github.com/your-username/repository-name">GitHub repository</a></td>
+    </tr>
+    <tr>
+      <td>Project name</td>
+      <td>Briefly describe the SOC lab, investigation, or detection project.</td>
+      <td><a href="https://github.com/your-username/repository-name">GitHub repository</a></td>
+    </tr>
+  </tbody>
+</table>
+
+### Certification in Progress
+
+| Certification | Status |
 | :--- | :--- |
-| Web exploitation | 🟩🟩🟩🟩🟩⬜ |
-| Cryptography | 🟩🟩🟩🟩⬜⬜ |
-| Forensics / DFIR | 🟩🟩🟩🟩⬜⬜ |
-| Reverse engineering | 🟩🟩🟩⬜⬜⬜ |
-| Binary exploitation | 🟩🟩⬜⬜⬜⬜ |
-| SIEM / log analysis | 🟩🟩🟩🟩⬜⬜ |
-| Detection engineering | 🟩🟩🟩⬜⬜⬜ |
- 
-<sub>Levels are my own estimate. I update them when I level up.</sub>
- 
+| TryHackMe Security Analyst Level 1 (SAL1) | In progress |
+
+## Vulnerability Assessment
+
+For authorized, in-scope servers, I document validated findings and translate them into prioritized remediation work.
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="22%">Server</th>
+      <th width="28%">Vulnerability Assessment</th>
+      <th width="18%">Category</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>FTP Server</td>
+      <td><a href="https://example.com/repo">Vulnerability Assessment</a></td>
+      <td>FTP</td>
+    </tr>
+  </tbody>
+</table>
+
+## GRC Development
+
+Developing familiarity with governance, risk, and compliance practices, including practical security controls, risk-based prioritization, evidence handling, and clear written procedures.
+
+## CTF Write-ups
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="22%">Platform / CTF</th>
+      <th width="28%">Game / Challenge</th>
+      <th width="18%">Category</th>
+      <th width="32%">Write-up</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://example.com/ctf">Example CTF</a></td>
+      <td><a href="https://example.com/challenge">Example challenge</a></td>
+      <td>Web</td>
+      <td><a href="writeups/platform/challenge.md">Example write-up</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<sub>Example row only — replace its links and details with your own challenges.</sub>
+
+
 ---
- 
-## 🚩 CTF Writeups
- 
-I write up every challenge I solve, mostly so future-me stops forgetting how things worked.
- 
-| Category | Writeups |
-| :--- | :--- |
-| 🌐 Web | [`writeups/web`](writeups/web) |
-| 🔐 Crypto | [`writeups/crypto`](writeups/crypto) |
-| 🧠 Reversing | [`writeups/reversing`](writeups/reversing) |
-| 💥 Pwn | [`writeups/pwn`](writeups/pwn) |
-| 🕵️ Forensics | [`writeups/forensics`](writeups/forensics) |
-| 🧩 Misc / OSINT | [`writeups/misc`](writeups/misc) |
- 
----
- 
-## 🛡️ SOC Analyst Projects
- 
-Home-lab projects that take a real attack, break it down, and build the detection for it.
- 
-**[Project name]**: Short description of the attack chain you simulated and what you caught.
-`Splunk` · `Sysmon` · `Sigma` · `MITRE ATT&CK`
- 
-**[Project name]**: Short description of the incident and how you triaged it.
-`Wazuh` · `ELK` · `Suricata` · `TheHive`
- 
-**[Project name]**: Short description of the detection rules you wrote and how you tested them.
-`KQL` · `Atomic Red Team` · `Velociraptor`
- 
----
- 
-## 🧰 Loadout
- 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Ghidra](https://img.shields.io/badge/Ghidra-E94A2A?style=flat-square&logoColor=white)
-![Kali](https://img.shields.io/badge/Kali-557C94?style=flat-square&logo=kalilinux&logoColor=white)
- 
----
- 
+
+<div align="center">
+
+<sub>Curiosity · clarity · continuous learning</sub>
+
+</div>

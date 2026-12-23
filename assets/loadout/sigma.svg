@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="28" viewBox="0 0 84 28">
+  <rect width="84" height="28" rx="4" fill="#17243A"/>
+  <rect x=".5" y=".5" width="83" height="27" rx="3.5" fill="none" stroke="#29415E"/>
+  <path d="M20 9H9v3h8v3H9v4h11" fill="none" stroke="#7DD3FC" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/>
+  <text x="27" y="18" fill="#E6F4FF" font-family="Arial,sans-serif" font-size="12">Sigma</text>
+</svg>

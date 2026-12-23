@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="28" viewBox="0 0 88 28">
+  <rect width="88" height="28" rx="4" fill="#17243A"/>
+  <rect x=".5" y=".5" width="87" height="27" rx="3.5" fill="none" stroke="#29415E"/>
+  <circle cx="10" cy="10" r="2.3" fill="#7DD3FC"/>
+  <circle cx="18" cy="10" r="2.3" fill="#9FEF00"/>
+  <circle cx="10" cy="18" r="2.3" fill="#9FEF00"/>
+  <circle cx="18" cy="18" r="2.3" fill="#7DD3FC"/>
+  <text x="27" y="18" fill="#E6F4FF" font-family="Arial,sans-serif" font-size="12">Elastic</text>
+</svg>
