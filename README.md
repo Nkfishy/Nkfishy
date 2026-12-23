@@ -36,7 +36,7 @@ I’m building a broad cybersecurity foundation with a focus on both operational
 
 ## Focus Areas
 
-<table width="100%">
+<table width="100%" style="width:100%;display:table;table-layout:fixed">
   <colgroup>
     <col width="8%" />
     <col width="30%" />
@@ -72,7 +72,7 @@ I’m building a broad cybersecurity foundation with a focus on both operational
 <img src="assets/loadout/splunk.svg" height="28" alt="Splunk" /> <img src="assets/loadout/siem.svg" height="28" alt="SIEM" /> <img src="assets/loadout/elastic.svg" height="28" alt="Elastic" /> <img src="assets/loadout/mitre-attck.svg" height="28" alt="MITRE ATT&CK" /> <img src="assets/loadout/sigma.svg" height="28" alt="Sigma" />
 ### SOC Projects
 
-<table width="100%">
+<table width="100%" style="width:100%;display:table;table-layout:fixed">
   <colgroup>
     <col width="16%" />
     <col width="68%" />
@@ -101,7 +101,7 @@ I’m building a broad cybersecurity foundation with a focus on both operational
 
 ### Certification in Progress
 
-<table width="100%">
+<table width="100%" style="width:100%;display:table;table-layout:fixed">
   <colgroup>
     <col width="75%" />
     <col width="25%" />
@@ -122,14 +122,14 @@ I’m building a broad cybersecurity foundation with a focus on both operational
 
 ## Vulnerability Assessment
 
-<table width="100%">
+<table width="100%" style="width:100%;display:table;table-layout:fixed">
   <colgroup>
     <col width="20%" />
     <col width="60%" />
     <col width="20%" />
-  </colgroup
-  </thead>
-    </tr>
+  </colgroup>
+  <thead>
+    <tr>
       <th>Server</th>
       <th>Vulnerability Assessment</th>
       <th>Category</th>
@@ -141,15 +141,11 @@ I’m building a broad cybersecurity foundation with a focus on both operational
       <td><a href="https://github.com/Nkfishy/vulnerability-assessment-writeup/blob/main/advisory-ftp-server.md">Vulnerability Assessment</a></td>
       <td>FTP</td>
     </tr>
-  </tbody>
-   <tbody>
     <tr>
       <td>Custem DNS Server</td>
       <td><a href="https://github.com/Nkfishy/vulnerability-assessment-writeup/blob/main/advisory-sDNS-server.md">Vulnerability Assessment</a></td>
       <td>DNS</td>
     </tr>
-  </tbody>
-   <tbody>
     <tr>
       <td>Web Server</td>
       <td><a href="https://github.com/Nkfishy/vulnerability-assessment-writeup/blob/main/advisory-web-application.md">Vulnerability Assessment</a></td>
@@ -164,7 +160,7 @@ Developing familiarity with governance, risk, and compliance practices, includin
 
 ## CTF Write-ups
 
-<table width="100%">
+<table width="100%" style="width:100%;display:table;table-layout:fixed">
   <thead>
     <tr>
       <th width="22%">Platform / CTF</th>
