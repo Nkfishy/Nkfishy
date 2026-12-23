@@ -11,10 +11,10 @@
  
 > *hunter-in-training: breaking boxes by day, writing detections by night.*
  
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/YOUR_USERNAME)
-[![HackTheBox](https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/YOUR_ID)
-[![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)](#-soc-analyst-projects)
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Nkfishy)
+[![HackTheBox](https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://profile.hackthebox.com/profile/019e4226-a648-719d-bc7e-006f1850aa72?utm_medium=copy_url)
+<!--[![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white)](#-soc-analyst-projects)
+[![Linkedin](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)-->
  
 </div>
  
@@ -49,12 +49,6 @@ I write up every challenge I solve, mostly so future-me stops forgetting how thi
 | 🕵️ Forensics | [`writeups/forensics`](writeups/forensics) |
 | 🧩 Misc / OSINT | [`writeups/misc`](writeups/misc) |
  
-**Latest drops**
- 
-- **[Challenge name]** (Platform, Category): one line on the trick that cracked it.
-- **[Challenge name]** (Platform, Category): one line on the trick that cracked it.
-- **[Challenge name]** (Platform, Category): one line on the trick that cracked it.
- 
 ---
  
 ## 🛡️ SOC Analyst Projects
@@ -84,17 +78,3 @@ Home-lab projects that take a real attack, break it down, and build the detectio
  
 ---
  
-## 📬 Contact
- 
-Reach out for CTF team invites, SOC role chats, or writeup feedback.
- 
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:you@example.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
- 
-<div align="center">
- 
-<img src="divider.svg" width="100%" alt="" />
- 
-<sub>Built with pixels and too much coffee. Press start to continue.</sub>
- 
-</div>
