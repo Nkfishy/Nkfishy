@@ -142,7 +142,7 @@ I’m building a broad cybersecurity foundation with a focus on both operational
       <td>FTP</td>
     </tr>
     <tr>
-      <td>Custem DNS Server</td>
+      <td>Custom DNS Server</td>
       <td><a href="https://github.com/Nkfishy/vulnerability-assessment-writeup/blob/main/advisory-sDNS-server.md">Vulnerability Assessment</a></td>
       <td>DNS</td>
     </tr>
