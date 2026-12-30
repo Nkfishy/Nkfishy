@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="Nkfishy, cybersecurity profile banner in charcoal and electric blue" />
+<img src="assets/profile_banner.jpeg" width="100%" alt="Nkfishy, cybersecurity profile banner in charcoal and electric blue" />
 
 <!--
 Developing practical skills in security operations, governance, risk, compliance, and security testing.
