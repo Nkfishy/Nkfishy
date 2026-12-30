@@ -28,6 +28,8 @@ I’m building a broad cybersecurity foundation with a focus on both operational
 
 
 ## SOC
+> [!Note]
+> 🚧 **This part is still in Progress** 🚧
 ### SOC Projects
 
 <table width="100%" style="width:100%;display:table;table-layout:fixed">
@@ -85,35 +87,8 @@ I’m building a broad cybersecurity foundation with a focus on both operational
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Writeups-red?style=for-the-badge&logo=tryhackme&logoColor=white)](https://github.com/Nkfishy/tryhackme_writeup)
 [![HackTheBox](https://img.shields.io/badge/HackTheBox-Writeups-green?style=for-the-badge&logo=hackthebox&logoColor=white)]()
 
-## Vulnerability Assessment
-
-<table width="100%" style="width:100%;display:table;table-layout:fixed">
-  <colgroup>
-    <col width="20%" />
-    <col width="60%" />
-    <col width="20%" />
-  </colgroup>
-  <thead>
-    <tr>
-      <th>Server</th>
-      <th>Vulnerability Assessment</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>FTP Server</td>
-      <td><a href="https://github.com/Nkfishy/vulnerability-assessment-writeup/blob/main/advisory-ftp-server.md">Vulnerability Assessment</a></td>
-    </tr>
-    <tr>
-      <td>Custom DNS Server</td>
-      <td><a href="https://github.com/Nkfishy/vulnerability-assessment-writeup/blob/main/advisory-sDNS-server.md">Vulnerability Assessment</a></td>
-    </tr>
-    <tr>
-      <td>Web Server</td>
-      <td><a href="https://github.com/Nkfishy/vulnerability-assessment-writeup/blob/main/advisory-web-application.md">Vulnerability Assessment</a></td>
-    </tr>
-  </tbody>
-</table>
+## Vulnerability Assessments
+[![VulnerabilityAssessments](https://img.shields.io/badge/Vulnerability%20Assessment-writeups-red?style=for-the-badge)](https://github.com/Nkfishy/vulnerability-assessment-writeup)
 
 <div align="center">
 
